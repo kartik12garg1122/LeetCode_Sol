@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/kartik12garg1122/LeetCode_Sol/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0014-longest-common-prefix](https://github.com/kartik12garg1122/LeetCode_Sol/tree/master/0014-longest-common-prefix) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/kartik12garg1122/LeetCode_Sol/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0131-palindrome-partitioning](https://github.com/kartik12garg1122/LeetCode_Sol/tree/master/0131-palindrome-partitioning) |
 | [0151-reverse-words-in-a-string](https://github.com/kartik12garg1122/LeetCode_Sol/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/kartik12garg1122/LeetCode_Sol/tree/master/0205-isomorphic-strings) |
 | [0301-remove-invalid-parentheses](https://github.com/kartik12garg1122/LeetCode_Sol/tree/master/0301-remove-invalid-parentheses) |
@@ -224,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0055-jump-game](https://github.com/kartik12garg1122/LeetCode_Sol/tree/master/0055-jump-game) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/kartik12garg1122/LeetCode_Sol/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0131-palindrome-partitioning](https://github.com/kartik12garg1122/LeetCode_Sol/tree/master/0131-palindrome-partitioning) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -291,6 +293,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/kartik12garg1122/LeetCode_Sol/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0090-subsets-ii](https://github.com/kartik12garg1122/LeetCode_Sol/tree/master/0090-subsets-ii) |
+| [0131-palindrome-partitioning](https://github.com/kartik12garg1122/LeetCode_Sol/tree/master/0131-palindrome-partitioning) |
 | [0301-remove-invalid-parentheses](https://github.com/kartik12garg1122/LeetCode_Sol/tree/master/0301-remove-invalid-parentheses) |
 ## Quicksort
 |  |
