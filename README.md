@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/kartik12garg1122/LeetCode_Sol/tree/master/0002-add-two-numbers) |
+| [0070-climbing-stairs](https://github.com/kartik12garg1122/LeetCode_Sol/tree/master/0070-climbing-stairs) |
 | [1903-largest-odd-number-in-string](https://github.com/kartik12garg1122/LeetCode_Sol/tree/master/1903-largest-odd-number-in-string) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/kartik12garg1122/LeetCode_Sol/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 ## Recursion
@@ -224,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/kartik12garg1122/LeetCode_Sol/tree/master/0055-jump-game) |
+| [0070-climbing-stairs](https://github.com/kartik12garg1122/LeetCode_Sol/tree/master/0070-climbing-stairs) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/kartik12garg1122/LeetCode_Sol/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0131-palindrome-partitioning](https://github.com/kartik12garg1122/LeetCode_Sol/tree/master/0131-palindrome-partitioning) |
 ## Binary Search Tree
@@ -303,4 +305,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0090-subsets-ii](https://github.com/kartik12garg1122/LeetCode_Sol/tree/master/0090-subsets-ii) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/kartik12garg1122/LeetCode_Sol/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
