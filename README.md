@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/kartik12garg1122/LeetCode_Sol/tree/master/0035-search-insert-position) |
 | [0055-jump-game](https://github.com/kartik12garg1122/LeetCode_Sol/tree/master/0055-jump-game) |
 | [0090-subsets-ii](https://github.com/kartik12garg1122/LeetCode_Sol/tree/master/0090-subsets-ii) |
+| [0198-house-robber](https://github.com/kartik12garg1122/LeetCode_Sol/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/kartik12garg1122/LeetCode_Sol/tree/master/0200-number-of-islands) |
 | [0347-top-k-frequent-elements](https://github.com/kartik12garg1122/LeetCode_Sol/tree/master/0347-top-k-frequent-elements) |
 | [0455-assign-cookies](https://github.com/kartik12garg1122/LeetCode_Sol/tree/master/0455-assign-cookies) |
@@ -228,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/kartik12garg1122/LeetCode_Sol/tree/master/0070-climbing-stairs) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/kartik12garg1122/LeetCode_Sol/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0131-palindrome-partitioning](https://github.com/kartik12garg1122/LeetCode_Sol/tree/master/0131-palindrome-partitioning) |
+| [0198-house-robber](https://github.com/kartik12garg1122/LeetCode_Sol/tree/master/0198-house-robber) |
 ## Binary Search Tree
 |  |
 | ------- |
