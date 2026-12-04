@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/kartik12garg1122/LeetCode_Sol/tree/master/0090-subsets-ii) |
 | [0198-house-robber](https://github.com/kartik12garg1122/LeetCode_Sol/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/kartik12garg1122/LeetCode_Sol/tree/master/0200-number-of-islands) |
+| [0213-house-robber-ii](https://github.com/kartik12garg1122/LeetCode_Sol/tree/master/0213-house-robber-ii) |
 | [0347-top-k-frequent-elements](https://github.com/kartik12garg1122/LeetCode_Sol/tree/master/0347-top-k-frequent-elements) |
 | [0455-assign-cookies](https://github.com/kartik12garg1122/LeetCode_Sol/tree/master/0455-assign-cookies) |
 | [0704-binary-search](https://github.com/kartik12garg1122/LeetCode_Sol/tree/master/0704-binary-search) |
@@ -230,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0124-binary-tree-maximum-path-sum](https://github.com/kartik12garg1122/LeetCode_Sol/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0131-palindrome-partitioning](https://github.com/kartik12garg1122/LeetCode_Sol/tree/master/0131-palindrome-partitioning) |
 | [0198-house-robber](https://github.com/kartik12garg1122/LeetCode_Sol/tree/master/0198-house-robber) |
+| [0213-house-robber-ii](https://github.com/kartik12garg1122/LeetCode_Sol/tree/master/0213-house-robber-ii) |
 ## Binary Search Tree
 |  |
 | ------- |
